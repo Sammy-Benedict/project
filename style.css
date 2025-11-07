@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+
+}
+
+body {
+    margin-top: 5rem;
+    display: flex;
+    background-color: #f7f9fc;
+    justify-content: center;
+    padding-top: 90px;
+    align-items: center;
+    height: 70vh;
+}
+
+.contain_signup {
+    background-color: white;
+    padding: 3.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px;
+    width: 360px;
+
+}
+
+.account_form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.account_form p {
+    text-align: center;
+    color: #666;
+    font-size: 1.0rem;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #333;
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.pswd_cont {
+    position: relative;
+}
+
+button {
+    width: 100%;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.login_msg a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.login_msg {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+.divider {
+    text-align: center;
+    margin: 1rem 0;
+    color: #aaa;
+    font-size: 0.85rem;
+}
